@@ -2,6 +2,7 @@
 
  This is a picture of the full circuit through part 2 of the project.
 
+
 Circuit Picture
 
 Part 1 - Video
