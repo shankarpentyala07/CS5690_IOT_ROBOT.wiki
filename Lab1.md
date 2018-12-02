@@ -83,7 +83,7 @@ Similarly to IFTTT, we found that the libraries made to work with the platform w
 
 ### Ubidots
 
-We found that Ubidots was antiquated and was no longer supported by Arduino as seen in this link
+We found that Ubidots was antiquated and was no longer supported by Arduino.
 
 ### Cloudino
 
