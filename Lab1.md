@@ -19,13 +19,13 @@ Circuit
 
 The circuit just connects every sensor back to the Arduino Uno and connects button switches in order to turn the circuit on and off.
 
-
+![1](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/Lab1/Documents/Lab1_Circuit.jpg)
 The circuit shown with every sensor visible
 
-
+![2](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/Lab1/Documents/Lab1_LCD.jpg)
 The LCD displaying a reading for humidity
 
-
+![3](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/Lab1/Documents/Lab1_visualization.jpg)
 The visualization of the data on Thingspeak
 
 ### Code
@@ -33,7 +33,7 @@ The visualization of the data on Thingspeak
 The code simply connects to a hotspot on one of our phones and then loops, reading from every sensor and sending the data to Thingspeak.
 Source Code
 
-
+![sc](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/Lab1/Documents/Lab1_Sourcecode.jpg)
 
 
 
