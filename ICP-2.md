@@ -31,7 +31,10 @@ Connect the Wi-Fi module so that the device can connect over the internet to Thi
 
 ### Additional Components:
 1.3 Buttons
+
 2. 3 LED Lights
+
 3. More resistors
+
 ### Part Objective:
 Connect lights to the device to show when heart-rate is at certain values and buttons to turn on and off the display or reset the device.
