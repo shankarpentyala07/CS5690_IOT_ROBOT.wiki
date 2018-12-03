@@ -25,7 +25,7 @@ Node red flow
 
 ### Objective:
 
-### Design a fire fighting robot prototype with the folowwing cirteria:
+### Design a fire fighting robot prototype with the following cirteria:
 
 Normal firefighting robot implementation
 Control movement of the robot using android
