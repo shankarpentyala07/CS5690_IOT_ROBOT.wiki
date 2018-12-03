@@ -19,7 +19,7 @@ In the past three weeks of IoT/Robot Programming class, we learned how to commun
 * Again, in case of a fire, the fire information will be send to thingspeak via Arduino Uno board.
 * That data also will be fetched by “Choregraphe” software through appropriate flow which in turn will be said by NAO robot.
 
-
+![1](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/Lab4/Documents/nao_robot.png)
 
 
 ### Materials Required:
@@ -37,10 +37,12 @@ In the past three weeks of IoT/Robot Programming class, we learned how to commun
 * Choregraphe
 * Thingspeak
 ### Node-red Flow:
+![2](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/Lab4/Documents/node_red_flow.png)
 
 node red flow
 
 ### Choregraphe Flow:
+![3](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/Lab4/Documents/choregraphe_flow.png)
 
 Choregraphe flow
 
