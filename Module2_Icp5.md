@@ -10,7 +10,7 @@ The objective of today's ICP is: Hands on Python Programming and introduction to
 
 Python
 Choreographic software
-NAO robot
+![1](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/Module2_Icp5/Documents/nao_robot.png)
 
 ### Methodology:
 
@@ -19,5 +19,9 @@ Virtual robot can also be controlled with the software.
 When the appropriate port number and IP for the robot is given, it is possible to control the robot from the software.
 We included some dialog and gestures for the robot to observe.
 The choreographic flow to show "Hello" gesture and giving the weather update is given below.
-Choreographic_flow
+
+![2](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/Module2_Icp5/Documents/choreographic_flow.png)
+
 Python code for choreographic software
+
+![3](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/Module2_Icp5/Documents/Python_code.png)
