@@ -19,9 +19,7 @@ We then tried to locally host a server on our raspberry pi using node-red. This 
 If we were able to construct this HTTP POST request correctly, we could have surely completed the project, but we were not able to do this after several more hours of work.
 Node red flow
 
-Code:
-
-Node red flow code
+![1](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/Module2_Icp4/Documents/node_red_flow.png)
 
 ### Problem 2:
 
@@ -32,7 +30,10 @@ Node red flow code
 Normal firefighting robot implementation
 Control movement of the robot using android
 You can use motor shield.
-Robot structure
+
+![2](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/Module2_Icp4/Documents/Robot.jpg)
+
+
 ### Working Principle:
 
 The robot was connected as per required.
@@ -42,4 +43,5 @@ Then Arduino code was uploaded to Arduino board.
 In MIT app inventor, project was created for the controlling of the robot.
 With MIT AI2 companion, the app can be accessed.
 By clicking the four switches (Forward, Backward, Left and Right), the movement of the robot can be controlled.
-MIT AI2 companion visualization
+
+![4](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/Module2_Icp4/Documents/MIT%20AI2%20companion%20visualization.jpg)
