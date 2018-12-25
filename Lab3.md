@@ -15,7 +15,7 @@ Use appropriate use of LED’s, buzzer’s and alerting system as previously exe
 
 ### Introduction:
 
-In the past three weeks of IoT/Robot Programming class, we learned how to communicate between Arduino and Raspberry Pi. We also used fingerprint sensor and firefighting robot with both of the platform. We learned how to view real time data through android app. The assignment #3 is a combination of all the previous three ICPs. The assignment can be subdivide into the following sections:
+The assignment can be subdivided into the following sections:
 
 Integrate a Light sensor and WIFI module with an Arduino Board.
 Transmit the data from the light sensor using WIFI module to thingspeak.
