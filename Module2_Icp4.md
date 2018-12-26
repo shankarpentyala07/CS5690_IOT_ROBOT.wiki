@@ -30,8 +30,7 @@ Node red flow
 Normal firefighting robot implementation
 Control movement of the robot using android
 You can use motor shield.
-
-![2](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/Module2_Icp4/Documents/Robot.jpg)
+)
 
 
 ### Working Principle:
