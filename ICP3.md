@@ -1,49 +1,105 @@
-### General Objective:
-Demonstrate how IoT can be used to monitor and transmit weather related data to provide a cheap alternative to home weather stations.
+### Team Number: 7
+### Team Member: Shankar Pentyala
+### Description:
 
-![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP3/Documents/ICP3.1.png?raw=true)
+```
+Assemble the following sensor according to schematics given in the lecture presentation slides:
+* Temperature sensor Module
+* Barometer Module
+* Light sensor module
+* UV sensor module
+* Dust sensor module separately
+* Display results in IDE monitor
 
+* Connect LCD with each component  and display results
+* Connect WIFI with each module
+* Transmit  the results for individual modules to ThingSpeakServerseparately
+* Visualize  the results  in Mobile
+```
 
-## Part 1 - Connect the Modules
-### Part Objective:
-Connect all of the different sensors to the breadboard and Arduino Uno separately and check their functionality by displaying to the LCD.
+### Source Code:
 
-### Components:
-Arduino Uno
-Breadboard
-Connectors and Resistors
-Temperature Sensor
-Barometer Sensor
-Light Sensor
-UV Sensor
-Dust Sensor
-
-
-
-### Barometer
-![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP3/Documents/ICP3.2.png?raw=true)
+```
 
 
-### Dust Sensor
+int result [5];           
+#include <Wire.h>         
+#include <SFE_BMP180.h>   
+#define ALTITUDE 3       
+SFE_BMP180 pressure;      
+#include <DHT.h>          
+#define DHTPIN 2          
+#define DHTTYPE DHT11    
+DHT dht(DHTPIN, DHTTYPE); 
 
-![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP3/Documents/ICP3.3.png?raw=true)
+void setup() {
+Serial.begin(9600);       
+Serial.println("Program started");
 
-### Temperature Sensor
+pinMode(A0, INPUT);       
+pinMode(A1, INPUT);       
+//BMP180 Setup
+if (pressure.begin())     
+ {Serial.println("BMP180 init success");
+ Serial.print("AWS :");
+ Serial.print("\t");
+ Serial.print("Rain Drop\t");
+ Serial.print("Pressure \t");
+ Serial.print("Air Hum\t");
+ Serial.print("\t");
+ Serial.println("Temp \t");}
+else                       
+  {
+    Serial.println("BMP180 init fail");
+    while (1);
+  }
+  
 
-![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP3/Documents/ICP3.4.png?raw=true)
+dht.begin(); 
+}
 
+void loop() {
+//analog setup
+int A_Rain = analogRead(A0);
+int A_Soil = analogRead(A1); 
+A_Rain = map(A_Rain, 800, 1023, 100, 0);
 
+result[1]=A_Rain;
 
-## Part 2
-### Part Objective:
-Connect the ESP8266 Wifi Module and send data collected from the different sensors to ThingSpeak and display it there.
+char status;
+double T, P, p0; 
+status = pressure.startTemperature();
+if (status != 0) {
+    delay(status);
+    status = pressure.getTemperature(T);
+    if (status != 0) {
+    status = pressure.startPressure(3);
+      if (status != 0) {
+        delay(status);
+        status = pressure.getPressure(P, T);
+        if (status != 0) {
+          p0 = pressure.sealevel(P, ALTITUDE);
+          result[2]=p0;
+        }}}}
+result[3] = dht.readHumidity();
+result[4] = dht.readTemperature();
+Serial.print(" \t");
+Serial.print(result[0]);
+Serial.print(" %\t");
+Serial.print("\t");
+Serial.print(result[1]);
+Serial.print(" %\t");
+Serial.print("\t");
+Serial.print(result[2]);
+Serial.print(" hPa \t");
+Serial.print(result[3]);
+Serial.print(" %\t");
+Serial.print("\t");
+Serial.print(result[4]);
+Serial.println("C \t");
+delay(5000);
+}
+```
 
-### Additional Components:
-The ESP8266 Wifi Module
-
-![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP3/Documents/ICP3.5.jpg?raw=true)
-
-## Part 3
-### Part Objective:
-Connect all of the different modules and send all weather related data to ThingSpeak at once.
-
+### Youtube Video Link:
+https://www.youtube.com/watch?v=Tx1R2o1T0SE
