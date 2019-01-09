@@ -1,11 +1,21 @@
-### Objective: Introduction to Node-RED & Building First Flow on Node-RED Description:
+### Team Number: 7
+### Team Member: Shankar Pentyala
 
-* The first step was the installation of the node-red software
-* We created a simple flow for showing the date and time in the debug window.
-* Then we installed required libraries like "openweathermap" and "dashboard".
-* Using this new libraries we created a flow to show the weather.
-* Then we posted this weather in twitter.
-* The same thing was done for gmail.
-* Some problems were faced during working with gmail but those were fixed.
+### Title: Building Sample Flow on NodeRed and accessing webservice
+### Description: Post weather details from openweathermap on social network (twitter)
 
-### Conclusion: This ICP was helpful to understand the working principle for Node-red software.
+```
+1.Create your own credentials for open weather map and twitter web service
+2.Wire the necessary nodes for building the flow and post the weather details on Twitter
+```
+
+### YouTube Video Link:
+https://www.youtube.com/watch?v=w3BKA5WE8cA
+
+### References:
+
+http://noderedguide.com/
+
+
+
+
