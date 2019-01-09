@@ -1,53 +1,52 @@
-Create Celsius/Centigrade to Fahrenheit converter node:
-![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP6/6.PNG?raw=true)
+### Team Number: 7
+### Team Member: Shankar Pentyala
+### Description: Traffic Simulator on Arduino using Node-RED
+```
+Interfacing Arduino with Node-RED
+Make changes to the flow given in-class to simulate traffic signals and control the LEDs using Node-RED Dashboard
+```
 
-flow for celsius to fahrenheit
+Source Code:
 
-### Objective:
-Create a node using javascript which can convert temperature from Celsius/Centigrade to Fahrenheit.
+```
+<script type="text/javascript">
+    RED.nodes.registerType('celsius_fahrenheit',{
+        category: 'function',
+        color: '#a6bbcf',
+        defaults: {
+            name: {value:""}
+        },
+        inputs:1,
+        outputs:1,
+        icon: "file.png",
+        label: function() {
+            return this.name||"celsius_fahrenheit";
+        }
+    });
+</script>
 
-### Method:
-At first we created a directory and created the package.json file and made changes in it.
-We changed in the JavaScript file "celsius_fahrenheit.js" according to the conversion equation of Celsius to Fahrenheit conversion procedure.
-Then we made change in the html file as well.
-Then we installed the package from node.js command prompt.
-After that, node-red was closed and reopened again.
-Then the node "celsius_fahrenheit" is visible in the flows.
-We created the flow as per the figure.
-And then we deployed it.
-The output temperature in Fahrenheit for input 32' Celsius is given in the output.
-output for celsius to fahrenheit
+<script type="text/x-red" data-template-name="celsius_fahrenheit">
+    <div class="form-row">
+        <label for="node-input-name"><i class="icon-tag"></i> Name</label>
+        <input type="text" id="node-input-name" placeholder="Name">
+    </div>
+</script>
 
-## Problem 2:
-Interfacing Arduino with Node-RED traffic signal using node-red flow
-![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP6/6.1.png?raw=true)
+<script type="text/x-red" data-help-name="celsius_fahrenheit">
+    <p>A simple node that converts the temperature message payloads from celsius to fahrenheit</p>
+</script>
+<script>
+module.exports = function(RED) {
+    function TemperatureConverter(config) {
+        RED.nodes.createNode(this,config);
+        var node = this;
+        node.on('input', function(msg) {
+            msg.payload = (msg.payload*(9/5))+32;
+            node.send(msg);
+        });
+    }
+    RED.nodes.registerType("celsius_fahrenheit",TemperatureConverter);
+}
 
-### Objective:
-Create a Traffic Simulator on Arduino using Node-RED
-
-### Method:
-* At first, we installed Arduino nodes to node-red.
-* Then we created the flow as per the figure.
-* Then a function was created to count from 0 to 2.
-* A delay was introduced to slow the interval between the for loop in the function.
-* A switch node with three output was introduced which will send value to different output depending on the input from the function.
-* Three toggle nodes was introduced for each switch case, which will look for the output of the other switch and depending on them gives output to different pin.
-* Pin 9 was given to the green LED, pin 11 to the yellow LED and pin 13 for the red LED.
-* The code and the output is given below.
-Circuit_traffic_signal_node-red:
-![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP6/6.2.jpg?raw=true)
-
-
-## Problem 3 (Extra Point):
-Controlling Arduino from dashboard. Traffic signal from dashboard
-![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP6/6.3.png?raw=true)
-
-### Objective:
-To control the traffic light from dashboard of node-red.
-
-### Method:
-We created the flow as per the given diagram.
-At the dashboard, if any of the switch is turned on, the corresponding LED will turn on.
-The figure of the dashboard is given below.
-traffic signal from dashboard
-![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP6/6.4.png?raw=true)
+</script>
+```
