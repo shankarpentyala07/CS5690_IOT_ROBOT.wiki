@@ -3,21 +3,21 @@
 ### Title: Connecting NodeRED with sensortag  and visualizing the data
 ### Description: Visualize all the sensor related info on NodeRED dashboard 
 
-### Random Number
+### Random Number Flow:
 ![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP5/Documents/ICP5.1.png?raw=true)
 
 
-### Change
+### Change to Random Number Flow:
 ![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP5/Documents/ICP5.2.png?raw=true)
 
 
-### Range
+### Range Flow:
 ![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP5/Documents/ICP5.3.png?raw=true)
 
-### RBE
+### RBE Flow:
 ![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP5/Documents/ICP5.4.png?raw=true)
 
-### HTTP
+### HTTP Flow:
 ![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP5/Documents/ICP5.5.png?raw=true)
 
 
