@@ -50,3 +50,10 @@ module.exports = function(RED) {
 
 </script>
 ```
+
+YouTube Video Link:
+
+https://www.youtube.com/watch?v=8ieIUo2GpFs
+
+References:
+https://makezine.com
