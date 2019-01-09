@@ -1,15 +1,8 @@
-## Node-Red II
-### General Objective:
-Begin to use node-red in more use-cases. Specifically, after some "demos", connect to the SensorTag and display data on the node-red dashboard for all of the data given by the sensor.
+### Team Number: 7
+### Team Member: Shankar Pentyala
+### Title: Connecting NodeRED with sensortag  and visualizing the data
+### Description: Visualize all the sensor related info on NodeRED dashboard 
 
-### Requirements:
-node-red
-all relevant nodes
-SensorTag
-### Part 1 - Demos
-### Part Objective:
-Become more familiar with the different nodes in the default "library" of nodes that come with node-red. We do this by doing "demos" with each of the nodes we want to learn that shows a simple use case of that node.
-## Demo
 ### Random Number
 ![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP5/Documents/ICP5.1.png?raw=true)
 
@@ -28,6 +21,9 @@ Become more familiar with the different nodes in the default "library" of nodes 
 ![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP5/Documents/ICP5.5.png?raw=true)
 
 
-## Part 2 - (TI) SensorTag
-### Part Objective:
-Read data from the sensor tag and use a SensorTag node as input, sending the data to different outputs.
+### YouTube Video Link:
+
+https://www.youtube.com/watch?v=Yw9k7kG0vf4
+
+### References:
+http://noderedguide.com/
