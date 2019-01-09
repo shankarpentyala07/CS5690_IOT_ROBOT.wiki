@@ -1,40 +1,78 @@
-### IOT for monitoring and transmission of information
-To demonstrate how IoT can be used to monitor and transmit heartbeat information using the internet.
+### Team Number: 7
+### Team Member: Shankar Pentyala
 
-Circuit Picture:
+### Description:
 
-![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP2/Documents/ICP2.png?raw=true)
+```
+•Create a heartbeat module Which can display heartbeats on LCD
+•Change the delay between heartbeats and compare the results. 
 
-### Components:
-1. Arduino Uno
+Connect Wifi Module
+•Which is able to transmit the data to cloud
+•Using ThingSpeak API key, try to fetch the sensor data•Using ThingSpeak visualize the data
 
-2. Bread Board
+```
 
-3. Pulse sensor
+### Source Code:
 
-4. LCD
+```
+#include <SoftwareSerial.h>
+#define DEBUG true
+SoftwareSerial esp8266(9,10); 
+#include <LiquidCrystal_PCF8574.h>
+#include <stdlib.h>
+#include <Time.h>
 
-5. 10k potentiometer
 
-6. Connecting wires
+int sensorPin = A0;    
+float sensorValue = 0;  
+int count=9;
+int starttime = 0;
+int heartrate = 0; 
+boolean counted = false;
 
-### Part Objective:
-Connect the heartbeat (pulse) sensor to the Arduino, read a heartbeat and display it on the LCD
 
-### Additional Components:
-1. Wi-Fi module ESP8266
-2. 1k resistors
-3. 220 ohm resistors
+void setup() {
+  
+  pinMode(sensorPin, INPUT); 
+  Serial.begin(9600);
+}
 
-### Part Objective:
-Connect the Wi-Fi module so that the device can connect over the internet to ThinkSpeak and display our data in a chart.
 
-### Additional Components:
-1.3 Buttons
+void loop() {
+ 
 
-2. 3 LED Lights
+starttime = millis();
+while (millis()<starttime+10000)                          
+{ 
+  sensorValue = analogRead(sensorPin);
+  if (sensorValue >550 && counted == false)         
+  {                                                                
+    count++;
+    counted = true;  
+  }
+  else if (sensorValue < 500)
+  {
+    counted = false; 
+  } 
+}
 
-3. More resistors
+    heartrate = count*6;                                    
+ Serial.println(heartrate);                                   
 
-### Part Objective:
-Connect lights to the device to show when heart-rate is at certain values and buttons to turn on and off the display or reset the device.
+  heartrate=0;
+  count =0;
+}
+
+```
+
+### YouTube Video Link:
+
+https://www.youtube.com/watch?v=zBW_13DwkAo
+
+### Issues:
+ESP8266 sensor is not working and hence unable to connect wifi.
+
+### References:
+www.circuitdigest.com
+
