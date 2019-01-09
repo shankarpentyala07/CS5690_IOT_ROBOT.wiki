@@ -1,23 +1,26 @@
 ### Team Number: 7
 ### Team Member: Shankar Pentyala
-### Title: Connecting NodeRED with sensortag  and visualizing the data
-### Description: Visualize all the sensor related info on NodeRED dashboard 
 
-### Random Number Flow:
+```
+Title: Connecting NodeRED with sensor tag  and visualizing the data
+Description: Visualize all the sensor related info on NodeRED dashboard 
+```
+
+ * Random Number Flow:
 ![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP5/Documents/ICP5.1.png?raw=true)
 
 
-### Change to Random Number Flow:
+* Change to Random Number Flow:
 ![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP5/Documents/ICP5.2.png?raw=true)
 
 
-### Range Flow:
+*  Range Flow:
 ![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP5/Documents/ICP5.3.png?raw=true)
 
-### RBE Flow:
+*  RBE Flow:
 ![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP5/Documents/ICP5.4.png?raw=true)
 
-### HTTP Flow:
+*  HTTP Flow:
 ![](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP5/Documents/ICP5.5.png?raw=true)
 
 
