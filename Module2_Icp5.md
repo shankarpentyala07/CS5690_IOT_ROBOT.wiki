@@ -28,3 +28,8 @@ The choreographic flow to show "Hello" gesture and giving the weather update is 
 Python code for choreographic software
 
 ![3](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/Module2_Icp5/Documents/Python_code.png)
+
+YouTube Video Link:
+https://www.youtube.com/watch?v=zc4VJdufGnk
+
+The Video is Self Explanatory.
