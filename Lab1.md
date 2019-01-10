@@ -37,17 +37,6 @@ The circuit shown with every sensor visible
 
 The LCD displaying a reading for humidity
 
-![3](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/Lab1/Documents/Lab1_visualization.jpg)
-
-The visualization of the data on Thingspeak
-
-* Source Code
-
-![sc](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/Lab1/Documents/Lab1_Sourcecode.jpg)
-
-
-
-
 
 ### esp8266 Module Issues
 
@@ -57,6 +46,8 @@ I have a problem with ESP8266 wifi sensor not working proper,so unable to things
 ### Thingsboard
 
 Thingsboard is not an online host like Thingspeak but instead requires you to install a server to host the data yourself. 
+
+```
 WARNING: An illegal reflective access operation has occurred
 WARNING: Illegal reflective access by org.springframework.cglib.core.ReflectUtils$1 (jar:file:/C:/Users/Kenton/Desktop/School/IoT/thingsboard/lib/thingsboard.jar!/BOOT-INF/lib/spring-core-4.3.4.RELEASE.jar!/) to method
 java.lang.ClassLoader.defineClass(java.lang.String,byte[],int,int,java.security.ProtectionDomain) 
@@ -66,6 +57,7 @@ WARNING: All illegal access operations will be denied in a future release
 Error creating bean with name 'org.springframework.boot.autoconfigure.MessageSourceAutoConfiguration': Initialization of bean failed; nested exception is java.lang.NoClassDefFoundError: javax/xml/bind/ValidationException 
 ThingsBoard installation failed!
 
+```
 YouTube Video Link:
 https://www.youtube.com/watch?v=qBtY15GJTjY
 
