@@ -35,13 +35,11 @@ Code for tweet data
 
 temperature: 20'C
 
-### Output:
-![3](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/Lab2/Documents/Output.png)
-
-Dashboard Visualization 
-
 YouTube Video Link:
 
 https://www.youtube.com/watch?v=oPnAPNCAq4o
 
-(Thanks to instructor Rohith for helping me in succesful completion of Lab2)
+(Thanks to instructor Rohith for helping me in successful completion of Lab2)
+
+References:
+www.instructables.com
