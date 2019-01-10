@@ -8,6 +8,14 @@
 
 ```
 
+### Node Red Flow:
+
+![1](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP7/Documents/7.1.png)
+
+### Graphs:
+
+![2](https://github.com/shankarpentyala07/CS5690_IOT_ROBOT/blob/master/ICP7/Documents/7.2.png)
+
 ### Youtube Video Link:
 
 https://www.youtube.com/watch?v=toR3Mz_u0Yk
