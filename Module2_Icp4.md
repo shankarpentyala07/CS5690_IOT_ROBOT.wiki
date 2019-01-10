@@ -1,3 +1,7 @@
+### Team Number: 7
+### Team Member: Shankar Pentyala
+### Description:
+
 ### Connect Arduino to Raspberry Wirelessly
 
 ### Problem 1:
