@@ -1,3 +1,7 @@
+### Team Number: 7
+### Team Member: Shankar Pentyala
+
+
 ## Objective:
 * Fingerprint based Voting System using Arduino Board
 * Connect Arduino Uno Board and Raspberry PI
