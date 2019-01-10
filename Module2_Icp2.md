@@ -6,7 +6,8 @@ To control the LED light using MIT App Inventor.
 ```
 Follow the guidelines in the Lecture. After implementation of lecture application, you are required to customize the application according to the following points.
 
-1. Connect any sensor with arduino.2.Display the results in an android app developed using MIT App Inventor
+1. Connect any sensor with arduino.
+2.Display the results in an android app developed using MIT App Inventor
 
 ```
 ### Steps:
