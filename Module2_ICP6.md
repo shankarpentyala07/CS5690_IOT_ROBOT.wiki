@@ -11,7 +11,7 @@ Or
 3. Try to make the scenario seem close to real world
 ```
 
-## Problem 1:
+
 Create a conversation with NAO robot. Make NAO ask a question and depending on what you say, NAO should have different replies.
 
 
