@@ -10,4 +10,7 @@
 
 ### Youtube Video Link:
 
+https://www.youtube.com/watch?v=toR3Mz_u0Yk
 
+### References:
+http://noderedguide.com/
